@@ -154,3 +154,14 @@ body.chess .game-hero img { width: 130px; height: 184px; object-fit: contain; bo
 /* Ghost Puzzle: Gravity (no wide key art, so the hero is a plain night sky) */
 body.ghost.gravity .hero { background: linear-gradient(180deg, #4a1530 0, #140d2b 100%); padding: 64px 0 48px; }
 @media (min-width: 761px) and (max-width: 960px) { .panels { grid-template-columns: 1fr 1fr; } }
+
+/* home: slim banner, games first */
+.hero.home .wrap { min-height: 104px; flex-direction: row; align-items: center; gap: 16px; padding-top: 0; }
+.hero.home h1 { font-size: clamp(21px, 3.4vw, 32px); margin: 0; }
+.hero.home .swan { width: 72px; height: 96px; align-self: flex-end; }
+main.home { padding-top: 28px; }
+main.home .panel-art { height: 320px; }
+main.home .panel-body { padding: 20px 24px 22px; }
+main.home .panel-body p { margin-bottom: 14px; }
+main.home .panel-body .links { margin-top: auto; gap: 4px 14px; }
+@media (max-width: 760px) { .hero.home .wrap { min-height: 84px; } .hero.home .swan { width: 58px; height: 77px; } main.home { padding-top: 18px; } main.home .panel-art { height: 230px; } }
